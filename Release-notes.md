@@ -1,6 +1,6 @@
-# R1.2 (unreleased, start of beta is planned to 2016-01-26)
+## R1.2 (unreleased, start of beta is planned to 2016-01-26)
 
-# R1.1 (beta testing, release is planned to 2016-01-19)
+## R1.1 (beta testing, release is planned to 2016-01-19)
 
 related [PR-30](https://github.com/StepicOrg/stepic-android/pull/30)
 
