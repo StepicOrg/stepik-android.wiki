@@ -1,6 +1,23 @@
-### R1.2 (unreleased, start of beta is planned to 2016-01-26)
+### R1.2 (beta-testing, release is planned to 2016-02-02)
 
-solve tasks in app
+* add **quizzes in app**:
+  * number
+  * math
+  * multiple choice
+  * single choice
+  * string
+  * free-answer (without peer-review and attachments)
+  * sorting
+  * matching
+  * pycharm (text about PyCharm like web version)
+* unit state is updating automatically
+* steps always cache (except video), when user go into lesson
+* fix wrong encode of e-mail and password, search courses
+* when user choose answer, but not submit, it forgot only after user leaves unitList screen or goes into another unit.
+* ripple effect on join button
+* free answer icon is updated (pencil now)
+* when user enters incorrect login/password, he/she sees toast with message about wrong login/password
+
 
 ### R1.1 (released 2016-01-19)
 
