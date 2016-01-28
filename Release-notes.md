@@ -1,5 +1,6 @@
 ### R1.2 (beta-testing, release is planned to 2016-02-02)
 
+related [PR-32](https://github.com/StepicOrg/stepic-android/pull/32), [PR-33](https://github.com/StepicOrg/stepic-android/pull/33)
 * add **quizzes in app**:
   * number
   * math
@@ -17,6 +18,13 @@
 * ripple effect on join button
 * free answer icon is updated (pencil now)
 * when user enters incorrect login/password, he/she sees toast with message about wrong login/password
+
+Add in fix 1.2.1:
+* fix bug when course was 'unenrolled' after user enrolls in SearchActivity
+* mark steps with peer-review
+* fix performance problem on Android <4.1.1, when steps is closed, when user tries solving tasks
+* make all dialogs cancelable
+* improve UX for Android M users, now after grants permission for external storage, app starts load automatically
 
 
 ### R1.1 (released 2016-01-19)
