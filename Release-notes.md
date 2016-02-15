@@ -1,4 +1,25 @@
-### R1.2 (beta-testing, release is planned to 2016-02-02)
+### R1.3 (beta-testing, release is planned to 2016-02-16)
+
+* add lesson cover for list of lessons
+* add progress bar for student's score in lessons
+* add registration in app
+* add remind password possibility
+* change style of button (**need testing on pre lollipop**). Now all buttons have pressed effect.
+* fix max length of password (to 128)
+* remove titles in toolbar menu for tablets
+* add new intro video (like this https://stepic.org/course/401)
+* indicate size of cache on "Clear cache" button in settings. Clear cache is available when user has at least one cached video.
+* hide button of "Clear all" in 'Downloads', when user doesn't have cached videos
+* change keypad in 'number' steps, because user cannot tap comma in landscape mode.
+* change view for 'string' steps, because some lessons require multiline. 
+* when user reads task in step list and doesn't touch screen, screen is always power on
+* update okhttp library
+* support .gif cover of course (like this https://stepic.org/course/401)
+* fix bug when position was changed incorrectly, when teacher change position in web (for section and units)
+* all cached data of users are removed when user logout.
+* fix bug when empty item was shown in steps activity.
+
+### R1.2 (released 2016-02-02)
 
 related [PR-32](https://github.com/StepicOrg/stepic-android/pull/32), [PR-33](https://github.com/StepicOrg/stepic-android/pull/33)
 * add **quizzes in app**:
