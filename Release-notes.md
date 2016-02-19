@@ -1,4 +1,7 @@
-### R1.3 (beta-testing, release is planned to 2016-02-16)
+### R1.4 (release is planned to 2016-02-25)
+¯\_(ツ)_/¯ 
+
+### R1.3 released 2016-02-19
 
 * add lesson cover for list of lessons
 * add progress bar for student's score in lessons
