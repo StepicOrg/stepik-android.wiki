@@ -1,5 +1,14 @@
-### R1.4 (release is planned to 2016-02-25)
-      ¯\_(ツ)_/¯ 
+### R1.4 (released 2016-02-25)
+* refactor database manager -> generic DAOs and DatabaseFacade
+* migrate to fragment API in CourseDetailActivity and StepsActivity
+* when drawer is opened and user press back, drawer will close instead of close app
+* profile is auto updated (with e-mails), when user in onCreate MainAcitivity
+* add feedback screen with zendesk support (if bad feedback), google play (if good)
+* auto insert primary e-mail to feedback
+* steps now are not updated from internet when user rotates device on Step screen
+* indicator of active step works correctly, when user rotates screen
+
+P.S. Kotlin is introduced into the project 
 
 ### R1.3 released 2016-02-19
 
