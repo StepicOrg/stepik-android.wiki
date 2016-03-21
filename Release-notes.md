@@ -1,4 +1,5 @@
 ### R1.5 (beta, release is planning 2016-03-24)
+[PR-37](https://github.com/StepicOrg/stepic-android/pull/37)
 * **video player with rate control for API 14+**
   * libvlc
   * flag in settings for external player (default is player of App with rate mangement)
