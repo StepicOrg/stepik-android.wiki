@@ -1,8 +1,11 @@
-### R1.5 (beta, release is planning 2016-03-24)
+### R1.5 (Release is planned 07-04-2016)
+=_=
+
+### R1.5 (Released 25-03-2016)
 [PR-37](https://github.com/StepicOrg/stepic-android/pull/37)
 * **video player with rate control for API 14+**
   * libvlc
-  * flag in settings for external player (default is player of App with rate mangement)
+  * flag in settings for external player (default is player of App with rate management)
   * rate is saved for device (example: if user choose x1.25 rate, then for all video will be this rate)
   * when headphones dropped, video is paused
   * when user rotates screen video continues playing
@@ -13,11 +16,14 @@
   * rate choosing (0.5, 0.75, 1 (default), 1.25, 1.5, 2)
   * full screen video (when button is pressed, then when user rotates screen, video orientation will not change)
   * auto hiding controls always(need testing)  4.5 sec after interact with controls, except video reaches end (controls will always visible, while user doesn't interact)
-*videos in Downloads are not reloads, when user changes configuration (rotate screen, etc)
-*when videos are downloads, user can click in notification bar to download manager, then Downloads screen will be opened
-* video is added dinamically in downloads screen after the end of downloading
-* fix russian text in feedback
+  * loading indicator, when video is loading
+* videos in Downloads are not reloads, when user changes configuration (rotate screen, etc)
+* when videos are downloads, user can click in notification bar to download manager, then Downloads screen will be opened
+* video is added dynamically in downloads screen after the end of downloading
+* fix Russian text in feedback
 * resolving of video quality ([APPS-93](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-93))
+* native libraries is built in 4 .apk for different architectures
+* debug version automatically has postfix -DEV
 
 
 
