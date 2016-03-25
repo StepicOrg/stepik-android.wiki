@@ -1,4 +1,4 @@
-### R1.5 (Release is planned 07-04-2016)
+### R1.6 (Release is planned 07-04-2016)
 =_=
 
 ### R1.5 (Released 25-03-2016)
