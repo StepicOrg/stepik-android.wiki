@@ -3,7 +3,7 @@
 
 ### R1.5 (Released 25-03-2016)
 1.5.4 hot fix:
-* fix power off
+* fix video's power off
 * fix wrong quality: now choose only nearest
 
 [PR-37](https://github.com/StepicOrg/stepic-android/pull/37)
