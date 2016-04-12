@@ -1,5 +1,10 @@
-### R1.6 (Release is planned 07-04-2016)
-=_=
+### R1.6 (beta testing 12-04-2016, release is re-planned 15-04-2016)
+
+[Related PR-39](https://github.com/StepicOrg/stepic-android/pull/39)
+* push notification about open/close sections in course, hard/soft deadlines
+* notification settings in app
+* branded launch screen [Google Material Design feature](https://www.google.com/design/spec/patterns/launch-screens.html)
+* transitions between activities are improved
 
 ### R1.5 (Released 25-03-2016)
 1.5.4 hot fix:
