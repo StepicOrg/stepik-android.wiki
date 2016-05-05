@@ -51,7 +51,7 @@
 
 
 
-### R1.4 (released 2016-02-25)
+### R1.4 (Released 2016-02-25)
 * refactor database manager -> generic DAOs and DatabaseFacade
 * migrate to fragment API in CourseDetailActivity and StepsActivity
 * when drawer is opened and user press back, drawer will close instead of close app
@@ -63,7 +63,7 @@
 
 P.S. Kotlin is introduced into the project 
 
-### R1.3 released 2016-02-19
+### R1.3 (Released 2016-02-19)
 
 * add lesson cover for list of lessons
 * add progress bar for student's score in lessons
@@ -84,7 +84,7 @@ P.S. Kotlin is introduced into the project
 * all cached data of users are removed when user logout.
 * fix bug when empty item was shown in steps activity.
 
-### R1.2 (released 2016-02-02)
+### R1.2 (Released 2016-02-02)
 
 related [PR-32](https://github.com/StepicOrg/stepic-android/pull/32), [PR-33](https://github.com/StepicOrg/stepic-android/pull/33)
 * add **quizzes in app**:
@@ -113,7 +113,7 @@ Add in fix 1.2.1:
 * improve UX for Android M users, now after grants permission for external storage, app starts load automatically
 
 
-### R1.1 (released 2016-01-19)
+### R1.1 (Released 2016-01-19)
 
 related [PR-30](https://github.com/StepicOrg/stepic-android/pull/30)
 
