@@ -1,6 +1,6 @@
 ### R1.8 (Release is planned 19-05-2016)
 
-### R1.7 (Released 5-05-2016)
+### R1.7 (Release is planned 5-05-2016)
 
 [Related PR-40](https://github.com/StepicOrg/stepic-android/pull/40)
 * update to new build tools (23.0.3)
