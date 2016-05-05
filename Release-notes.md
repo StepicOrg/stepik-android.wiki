@@ -1,6 +1,6 @@
 ### R1.8 (Release is planned 19-05-2016)
 
-### R1.7 (Release is planned 5-05-2016)
+### R1.7 (Released 5-05-2016)
 
 [Related PR-40](https://github.com/StepicOrg/stepic-android/pull/40)
 * update to new build tools (23.0.3)
@@ -11,7 +11,7 @@
   * sorting quiz
 * auto update for app (if in Google play -> open in GP, else update by apk)
 
-### R1.6 (Released is re-planned 22-04-2016)
+### R1.6 (Released 22-04-2016)
 
 [Related PR-39](https://github.com/StepicOrg/stepic-android/pull/39)
 * push notification about open/close sections in course, hard/soft deadlines
