@@ -1,5 +1,13 @@
 ### R1.7 (Release is planned 5-05-2016)
 
+[Related PR-40](https://github.com/StepicOrg/stepic-android/pull/40)
+* update to new build tools (23.0.3)
+* improve instructors view in about course screen
+* support **LaTeX** in 
+  * multiple quiz
+  * single quiz
+  * sorting quiz
+* auto update for app (if in Google play -> open in GP, else update by apk)
 
 ### R1.6 (Released is re-planned 22-04-2016)
 
