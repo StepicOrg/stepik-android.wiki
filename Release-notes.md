@@ -1,5 +1,21 @@
-### R1.8 (Release is planned 19-05-2016)
+### R1.9 (Released 02-06-2016)
 
+### R1.8 (Released 19-05-2016)
+[PR-41](https://github.com/StepicOrg/stepic-android/pull/41)
+
+* **downloading management**
+  * cancel all videos
+  * cancel 1 video
+  * update module/lesson status (cached and not), when video is canceling
+  * show progress of downloading video
+  * new style of downloading screen
+* new material progress bars (in course loading, in section/lesson items)
+* improve "Bad" feedback screen
+* fix "Bad" feedback bug (when request is not sent)
+* fix bug when user "Clear cache" in settings, but videos is not removed from download screen
+* fix spelling in some words
+* add course title in section list, if course title is not empty
+* change search icon in searchview context
 ### R1.7 (Release is planned 5-05-2016)
 
 [Related PR-40](https://github.com/StepicOrg/stepic-android/pull/40)
