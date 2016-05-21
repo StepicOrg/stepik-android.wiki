@@ -1,4 +1,4 @@
-### R1.9 (Released 02-06-2016)
+### R1.9 (Release is planned 02-06-2016)
 
 ### R1.8 (Released 19-05-2016)
 [PR-41](https://github.com/StepicOrg/stepic-android/pull/41)
