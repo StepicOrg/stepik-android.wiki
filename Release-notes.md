@@ -1,5 +1,20 @@
-### R1.9 (Release is planned 02-06-2016)
+### R1.10 (Release is planned 16-06-2016)
 
+### R1.9 (Released 03-06-2016)
+* **Comments**
+  * show comments and replies of step
+  * post comments and replies with plain text
+  * load more for comments and replies
+  * autoupdate list of comments, when user post comment
+  * LaTeX support for comments with optimization based on content of comment
+  * empty states for comments
+  * analytic for comments
+  * material design fab for writing comments
+  * support is_deleted = true
+* fix wrong tab after recreating StepActivity
+* fix bug with crash on null progress units
+* fix matching quiz problem
+* fix bugs
 ### R1.8 minor (released 24-05-2016)
 * improve images in stepicWebView
 * upgrade database for comments (for 1.9)
