@@ -1,4 +1,25 @@
+### R1.11 (Release is planned 30-06-2016)
+
+
 ### R1.10 (Release is planned 16-06-2016)
+* **SD-card transfer**
+  * make Storage Management Screen
+  * provide Storage Management to Android settings
+  * detect availability of SD-card
+  * the ability to select the storage for storing videos
+  * move all videos to SD-card
+  * hide SD-info on devices without SD-card
+  * settings in material design style
+  * clear cache in GB too
+* all compat dialogs with accent colors
+* accent color for progress dialogs on API 21+
+* fix bug with infinite loading
+* add 1.75 rate
+* update all icons for rate
+* **Comments**
+  * like/inlike/abuse
+  * likes are synced via internet after action
+  * time of commet
 
 ### R1.9 (Released 03-06-2016)
 * **Comments**
