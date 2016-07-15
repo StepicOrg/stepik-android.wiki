@@ -1,4 +1,16 @@
-### R1.12 (Release is planned 14-07-2016)
+### R1.13 (Release is planned 28-07-2016)
+
+### R1.12 (Released 14-07-2016)
+* Comments
+  * Order
+  * Stuff/teacher label
+  * Open links from comments
+  * Open profile of comment's author in web
+* Share course from detail and sections screens with Google dynamic links
+* hints for submissions (support LaTeX)
+* add Firebase analytics
+* fix whitespace problems
+* fix dumb scroll in sections
 
 ### R1.11 (Released 1-07-2016)
 
