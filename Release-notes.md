@@ -11,7 +11,7 @@
  * choose from user's primary calendars
  * check calendar's permission on adding
  * add analytic for calendar (look https://vyahhi.myjetbrains.com/youtrack/issue/APPS-373)
-* add analytic for opening app by LINK (/course/*/, course/*/syllabus...)
+* add analytic for opening app by LINK (/course/\*/, course/\*/syllabus...)
 
 ### R1.12 (Released 14-07-2016)
 * Comments
