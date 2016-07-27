@@ -1,4 +1,17 @@
+### R1.14 (Release is planned 11-08-2016)
+
 ### R1.13 (Release is planned 28-07-2016)
+
+* update VLC lib, make 5 apk instead of 3 for different types of abi
+* update butterknife lib
+* **Export deadlines to calendar with widget**
+ * suggest export to calendar for courses with deadlines in future
+ * show widget for this courses and not added to calendar
+ * show widget for re-started courses (new deadline > old deadline + 30 days)
+ * choose from user's primary calendars
+ * check calendar's permission on adding
+ * add analytic for calendar (look https://vyahhi.myjetbrains.com/youtrack/issue/APPS-373)
+* add analytic for opening app by LINK (/course/*/, course/*/syllabus...)
 
 ### R1.12 (Released 14-07-2016)
 * Comments
