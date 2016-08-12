@@ -1,6 +1,26 @@
-### R1.14 (Release is planned 11-08-2016)
+### R1.15 (Release is planned 25-08-2016)
 
-### R1.13 (Release is planned 28-07-2016)
+### R1.14 (Released 11-08-2016)
+* **Certificates**
+ * Open in google doc wrapper
+ * Share .pdf link (Web doesn't have another link)
+ * Add to LinkedIn profile directly
+ * Copy Link
+ * Persistent certificates
+* **Google Sign-in**
+ * Native dialog of google Sign In
+ * New Google Icon
+ * Handle case, when e-mail is already used
+* Optimize placeholders, remake in new style
+* Optimize performance for activity login
+* All 'EditText' are not fullscreen now
+* Show cached steps in StepsFragment before loading
+* Remake empty courses screen in material way
+* Optimize dependencies for gradle
+* Fix crash on Android 7 -> disable yandex Metrica for Android 7 yet
+* Refactor views -> ui (not confuse, when use MVP)
+
+### R1.13 (Released 28-07-2016)
 
 * update VLC lib, make 5 apk instead of 3 for different types of abi
 * update butterknife lib
