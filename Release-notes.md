@@ -1,4 +1,18 @@
-### R1.15 (Release is planned 25-08-2016)
+### R1.16 (Release is planned 08-09-2016)
+
+### R1.15 (Released 25-08-2016)
+* Glide instead of Fresco+Picasso (Picasso doesn't support gif, fresco has native crashes on Android 4+)
+* Fast Lesson Navigation
+  * Go to the next lesson (from all except the last lesson in the module)
+  * Go to the previous lesson (from all except the first lesson in the module)
+* Development: make component+modules for some screens with presenters
+* analytic for social login
+* Stepic.org -> Stepik.org
+* fix extra device check on launch
+* add secrets with git encrypt for TeamCity build
+* fix bug with fail login via social
+* fix crash and empty results in search (when page was empty)
+* disable firebase dynamic links on sharing
 
 ### R1.14 (Released 11-08-2016)
 * **Certificates**
