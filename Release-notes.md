@@ -1,4 +1,13 @@
-### R1.16 (Release is planned 08-09-2016)
+### R1.17 (Release is planned 22-09-2016)
+
+### R1.16 (Releaseв 08-09-2016)
+* Filters!
+  * Timing
+  * Language
+  * Persistency of filters
+  * Smart Language resolving
+* New Back Navigation: Root "My Courses"
+* Remake course loading -> extract Course Presenter
 
 ### R1.15 (Released 25-08-2016)
 * Glide instead of Fresco+Picasso (Picasso doesn't support gif, fresco has native crashes on Android 4+)
