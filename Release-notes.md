@@ -1,6 +1,6 @@
 ### R1.17 (Release is planned 22-09-2016)
 
-### R1.16 (Releaseв 08-09-2016)
+### R1.16 (Released 08-09-2016)
 * Filters!
   * Timing
   * Language
