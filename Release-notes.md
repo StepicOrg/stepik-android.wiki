@@ -1,4 +1,28 @@
-### R1.17 (Release is planned 22-09-2016)
+### R1.18 (Release is planned 13-10-2016)
+### R1.17 (Released 22-09-2016)
+* DeepLinks
+  * Open lesson, step and comment in the app
+    * handle not auth user
+    * handle connection problem
+    * handle wrong link or not accessed lesson/step
+    * handle empty steps
+  * Open module in the app
+    *highlight in section list, if user haven't access to the module, otherwise open the module
+* Sharing
+  * Steps
+  * Modules
+* Post view state to the server
+* Steps, which were shown offline, posting to server as viewed from Queue
+* Optimize video step placeholder for fast loading 
+* Optimize drawables creating for step's headers
+* Fix bug, when sections in course were not updated and may crash the app, when teacher remove some section
+* Fix bug, when app is not show units with null progreses
+* Remove dumb scrollbar from comments
+* Fix typo in russian locale
+* Peer-review icon + persistent
+* Development
+  * extract step loading logic to step presenter
+  * decompose AppModule to modules
 
 ### R1.16 (Released 08-09-2016)
 * Filters!
