@@ -1,4 +1,14 @@
-### R1.18 (Release is planned 13-10-2016)
+### R1.19 (Release is planned 20-10-2016)
+
+### R1.18 (Released 06-10-2016)
+* Format all text, resolve plain, html, reach html, fix bug with black webview on API < 21
+* Discounting policy for steps with settings
+* Question for loading lesson or section with 'Do not show' option
+* Save and Restore timestap of video by video id, when show in internal player
+* Add icon for not auth user on steps screen
+* Fix relative links only for webview (if text has rich html)
+* Float score for lessons with only 2 number after comma
+
 ### R1.17 (Released 22-09-2016)
 * DeepLinks
   * Open lesson, step and comment in the app
