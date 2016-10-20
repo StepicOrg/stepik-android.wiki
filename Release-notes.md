@@ -1,4 +1,7 @@
 ### R1.19 (Release is planned 20-10-2016)
+* fix overflow ids
+* make sb build
+* fix LaTeX problem on API < 21
 
 ### R1.18 (Released 06-10-2016)
 * Format all text, resolve plain, html, reach html, fix bug with black webview on API < 21
