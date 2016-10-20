@@ -1,4 +1,6 @@
-### R1.19 (Release is planned 20-10-2016)
+### R1.20 (Release is planned 3-11-2016)
+
+### R1.19 (Released 20-10-2016)
 * fix overflow ids
 * make sb build
 * fix LaTeX problem on API < 21
