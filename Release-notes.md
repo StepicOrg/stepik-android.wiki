@@ -1,4 +1,15 @@
-### R1.20 (Release is planned 3-11-2016)
+### R1.20 (Release is planned 3-11-2016, but will be relased 7-11-2016, because of long week-end)
+* **Notification center**
+  * Settings for notification receiving
+  * Notification list with pagination
+  * Notification categories 
+  * Unread notification highlighting
+  * Fast navigation to content from notification center
+* **Enable push-notification for all types&actions**
+* Fix clickable of links in course description
+* Add analytic for opening main menu tabs
+* Remove language filter in "My courses" for non-russian speakers
+* fix infinte loading in tasks, when internet is not enabled
 
 ### R1.19 (Released 20-10-2016)
 * fix overflow ids
