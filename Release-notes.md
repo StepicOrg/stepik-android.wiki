@@ -1,4 +1,6 @@
-### R1.20 (Release is planned 3-11-2016, but will be relased 7-11-2016, because of long week-end)
+### R1.21 (Release is planned 17-11-2016)
+
+### R1.20 (Release is planned 3-11-2016, but will be relased 7-11-2016, because of long week-end. Released 7-11-2016)
 * **Notification center**
   * Settings for notification receiving
   * Notification list with pagination
