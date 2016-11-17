@@ -1,4 +1,21 @@
-### R1.21 (Release is planned 17-11-2016)
+### R1.22 (Release is planned 1-12-2016)
+
+🙈
+
+### R1.21 (Released 17-11-2016)
+* **VK&FB** native auth
+* minsdk version was increased from 14 to 15
+* **profile** in app, name+avatar+short bio + description and streaks for local user
+  * open profile instructor
+  * open comment owner profile
+* exam button for opening in web
+* steps with submission restriction warning
+* handle 429 error on Login (brute force defending)
+* %EF%BB%BF problem was solved
+* infinite loading in video step was fixed
+* fix bug with non #fff cardview
+* fix bug when downloadId is negative
+* fix bug when device was registered for notifications only after the second launch of app
 
 ### R1.20 (Release is planned 3-11-2016, but will be relased 7-11-2016, because of long week-end. Released 7-11-2016)
 * **Notification center**
