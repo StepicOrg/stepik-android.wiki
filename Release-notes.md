@@ -1,6 +1,17 @@
-### R1.22 (Release is planned 1-12-2016)
+### R1.23 (Release is planned 15-12-2016)
 
 🙈
+
+
+### R1.22 (Released 1-12-2016)
+* reduce overdraw at some screens
+* fix sending of empty radio buttons
+* **notification for new users, which is signed, but is not enrolled "ever"**
+* **streaks with notifications and time interval planning**
+* update Google and Firebase libs
+* **Add audio tag for show in WebVIew**
+* fix some crashes
+
 
 ### R1.21 (Released 17-11-2016)
 * **VK&FB** native auth
