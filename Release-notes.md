@@ -1,6 +1,20 @@
-### R1.23 (Release is planned 15-12-2016)
+### R1.24 (Release is planned 29-12-2016)
 
 🙈
+### R1.23 (Released 15-12-2016)
+
+* fix rare crash on drag matching items
+* fix rare crash for empty quality
+* fix crash, when user click license notification in notification center
+* optimize steps screen (reduce overdraw and make layout more flat)
+* new launch, login, refistration screens for fast login via socials.
+* find courses and profile shortcuts for Android 7.1+
+* round icon for Android 7.1+
+* continue course button
+
+Dev:
+* ListView is finally changed to recylerview
+* course model is refactored
 
 
 ### R1.22 (Released 1-12-2016)
