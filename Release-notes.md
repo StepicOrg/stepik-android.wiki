@@ -9,6 +9,7 @@
 * optimize steps screen (reduce overdraw and make layout more flat)
 * new launch, login, refistration screens for fast login via socials.
 * find courses and profile shortcuts for Android 7.1+
+* share course after enroll
 * round icon for Android 7.1+
 * continue course button
 
