@@ -1,6 +1,16 @@
-### R1.24 (Release is planned 29-12-2016)
+### R1.25 (Release is planned 12-01-**2017**)
 
 🙈
+
+### R1.24 (Release is planned 29-12-2016, but released 28-12-2016)
+* fix wrong sorting in search courses (with pagination)
+* **Content for Anonymous Users**
+  * App indexing of open lessons (steps)
+  * Sign in line on lessons for anonymous
+  * Enroll after sign in for anonymous, when enroll is after sign in
+* Smart sorting of MyCourses: courses, where user watches steps, are on the top of list.
+
+
 ### R1.23 (Released 15-12-2016)
 
 * fix rare crash on drag matching items
