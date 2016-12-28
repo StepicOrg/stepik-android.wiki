@@ -1,4 +1,6 @@
-### R1.25 (Release is planned 12-01-**2017**)
+### R1.25 (Release is planned 12-01-2017
+***
+)
 
 🙈
 
