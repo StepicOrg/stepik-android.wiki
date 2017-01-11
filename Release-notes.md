@@ -1,6 +1,12 @@
-### R1.25 (Release is planned 12-01-2017)
+### R1.26 (Release is planned 26-01-2017)
 
 🙈
+
+### R1.25 (Release is planned 12-01-2017, but was 11-01-2017)
+* fix bug, when videos were not synced
+* open image from steps in zoomable screen
+* fix bug, when code was not shown in web view
+* hide invitation dialog, if user has chosen "do not want" once
 
 ### R1.24 (Release is planned 29-12-2016, but released 28-12-2016)
 * fix wrong sorting in search courses (with pagination)
