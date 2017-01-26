@@ -1,6 +1,21 @@
-### R1.26 (Release is planned 26-01-2017)
+### R1.27 (Release is planned 09-02-2017)
+
 
 🙈
+
+### R1.26 (Released 26-01-2017)
+* add some extra info about errors, when refresh token
+* add mixpanel with log app_opened
+* report custom event to Yandex metrica for Android > M
+* reset streak, if user swipe to dismiss
+* change default time interval for streaks
+* update libvlc
+* use advanced recycelr view for sortings and matching quizzes
+* **support matchinq quiz with LaTeX**
+* **support fill the blanks quiz with LaTeX**
+* add some missing fonts for MathJax
+* fix the bug, when \binom in LaTeX was not parsed
+* fix some small bugs
 
 ### R1.25 (Release is planned 12-01-2017, but was 11-01-2017)
 * fix bug, when videos were not synced
