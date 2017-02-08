@@ -1,7 +1,12 @@
-### R1.27 (Release is planned 09-02-2017)
-
-
+### R1.28 (Release is planned 22-02-2017)
 🙈
+
+### R1.27 (Released 08-02-2017)
+* fix bug pagination + filters
+* add supporting of .svg files at user.avatar & profile.avatar. (name of file should have .svg extenstion)
+* add extended log for refresh error
+* set schema for opening the local video (it helps to play video in external players)
+* reset volume of player from 150 to 100 (default) due to low sound quality
 
 ### R1.26 (Released 26-01-2017)
 * add some extra info about errors, when refresh token
