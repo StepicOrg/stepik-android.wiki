@@ -1,5 +1,14 @@
-### R1.28 (Release is planned 22-02-2017)
+### R1.28 (Release is planned 09-03-2017)
 🙈
+
+### R1.28 (Release is planned 22-02-2017, but released 27-02-2017)
+* **Table quiz with LaTeX**
+* change navigation (remove transition from Launch to Main Screen with back button)
+* Retrofit is updated to 2.1
+* Stetho is enabled
+* fix crash in comments: glide use activity's context, when activity had been destroyed, for showing .svg
+* Make refreshing token with POST and FormUrlEncoded instead of GET and query params
+* When response of refreshing is 401, make programatically logout.
 
 ### R1.27 (Released 08-02-2017)
 * fix bug pagination + filters
