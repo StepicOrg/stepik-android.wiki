@@ -1,5 +1,13 @@
-### R1.29 (Release is planned 09-03-2017)
+### R1.30 (Release is planned 23-03-2017)
 🙈
+
+### R1.29 (Release is planned 09-03-2017, but released 13-03-2017)
+* **determinate progress of video in Downloads, lessons, sections**
+* update to Kotlin 1.1
+* sign in for anonymous in certificate is fixed
+* popular courses instead of featured
+* discard courses on swipe to refresh and show only the 1st page
+* fix bug with not parsed style attrs in svg
 
 ### R1.28 (Release is planned 22-02-2017, but released 27-02-2017)
 * **Table quiz with LaTeX**
