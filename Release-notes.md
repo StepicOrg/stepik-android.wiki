@@ -1,5 +1,18 @@
-### R1.30 (Release is planned 23-03-2017)
+### R1.31 (Release is planned 06-04-2017)
 🙈
+### R1.30 (Released 24-03-2017)
+* **Add google smartlock for passwords**
+* add Are you sure dialog, when user wants to delete section or lesson
+* fix navigation bug (up button profile)
+* fix not centered empty views in profile
+* Kotlin: apply android extension plugin to Login, Launch, Registration, TextFeedback views
+* **add video length before opening in steps**
+* redesign drawer header, now streak info is showing + changed to black color
+* status bar color is changed to black
+* put app version, android OS version to User Agent Header
+* change placeholder for profile in comments, detailed profile, profile header
+* **Fix filter bug** if all or all except Persistent filter are chosen -> do not apply filter, fix some problems with languages and strange deadlines, refactor filter logic
+* add **fastlane** for continious delivery
 
 ### R1.29 (Release is planned 09-03-2017, but released 13-03-2017)
 * **determinate progress of video in Downloads, lessons, sections**
