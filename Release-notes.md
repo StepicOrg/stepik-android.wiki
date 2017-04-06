@@ -1,5 +1,16 @@
-### R1.31 (Release is planned 06-04-2017)
+### R1.32 (Release is planned 20-04-2017)
 🙈
+
+### R1.31 (Releaseв 06-04-2017)
+* Add UI espresso test for Login flow
+* Add tracking of opened enrolled/unenrolled course
+* make profile shareable
+* support Roboto fonts
+* track step types, when user open and solve it
+* Add unit tests for profile
+* Add first A/B for "Continue" (hotfixed)
+* add tracking of Auth flow
+
 ### R1.30 (Released 24-03-2017)
 * **Add google smartlock for passwords**
 * add Are you sure dialog, when user wants to delete section or lesson
