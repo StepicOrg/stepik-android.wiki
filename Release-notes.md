@@ -1,7 +1,7 @@
 ### R1.32 (Release is planned 20-04-2017)
 🙈
 
-### R1.31 (Releaseв 06-04-2017)
+### R1.31 (Released 06-04-2017)
 * Add UI espresso test for Login flow
 * Add tracking of opened enrolled/unenrolled course
 * make profile shareable
