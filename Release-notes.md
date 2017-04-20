@@ -1,5 +1,20 @@
-### R1.32 (Release is planned 20-04-2017)
+### R1.33 (Release is planned 04-05-2017)
 🙈
+
+### R1.32 (Released 20-04-2017)
+* fix crash, when body of step may be not success and app throws NPE
+* fix crash, when step may be swiping fast and glide try to post video thumbnail on null view (popular)
+* change line separator for freshdesk, use html instead of not working plain text
+* **disable sound and vibration for notifications, which were received between 23:00 and 8:00**
+* support color in LaTeX
+* write e-mail on positive feedback for non-store apps
+* **only wi-fi downloading extra warning for enable Wi-Fi**
+* **fast routing between lessons and modules**
+* Development
+  * update dagger to 2.10
+  * use @Binds instead of @Provide for reducing number of boilerplate code
+  * unit tests for fast routing
+
 
 ### R1.31 (Released 06-04-2017)
 * Add UI espresso test for Login flow
