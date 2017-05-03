@@ -1,5 +1,11 @@
-### R1.33 (Release is planned 04-05-2017)
+### R1.34 (Release is planned 18-05-2017)
 🙈
+
+### R1.33 (Release is planned 04-05-2017, but was 03-05-2017)
+* Next instead of Try again button after correct submission of step (try again is secondary now)
+* add icon for linux-code step
+* fix popular crashes from analytic system
+* fix logout for smartlock (prevent auto login)
 
 ### R1.32 (Released 20-04-2017)
 * fix crash, when body of step may be not success and app throws NPE
