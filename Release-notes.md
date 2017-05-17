@@ -1,5 +1,22 @@
-### R1.34 (Release is planned 18-05-2017)
+### R1.35 (Release is planned 01-06-2017)
 🙈
+
+### R1.34 (Released 18-05-2017)
+* do not serialize nulls in requests&responses
+* remove restriction on max lines in section item
+* **ExoPlayer** instead of VLC
+  * apk size is reduced (20mb->10mb)
+  * 1 apk instead of 5 for each ABI
+  * speed playback support
+  * external keyboard support
+  * big buttons for play/pause rewind, fastforward video
+  * black transparent overlay for video
+  * lock screen orientation preference
+  * buffering video
+  * pause on incoming call
+  * pause on unpluging earheads
+  * split screen for Android N+ and Samsung Tablets. Auto resizing of video
+  * open External player on Api 15
 
 ### R1.33 (Release is planned 04-05-2017, but was 03-05-2017)
 * Next instead of Try again button after correct submission of step (try again is secondary now)
