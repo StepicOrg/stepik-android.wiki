@@ -122,7 +122,7 @@
 * fix rare crash for empty quality
 * fix crash, when user click license notification in notification center
 * optimize steps screen (reduce overdraw and make layout more flat)
-* new launch, login, refistration screens for fast login via socials.
+* new launch, login, registration screens for fast login via socials.
 * find courses and profile shortcuts for Android 7.1+
 * share course after enroll
 * round icon for Android 7.1+
