@@ -1,5 +1,14 @@
-### R1.35 (Release is planned 01-06-2017)
+### R1.35 (Release is planned 15-06-2017)
 🙈
+### R1.35 (Released 31-05-2017)
+* Reduce size of .apk
+  * turn on ProGuard
+  * disable multidex for release builds
+* Fix english translation
+* Development
+  * reduce bus using
+  * make new dimension for flavors: prod/development (development has minApi 21)
+  * speed up building by using gradle cache
 
 ### R1.34 (Released 18-05-2017)
 * do not serialize nulls in requests&responses
