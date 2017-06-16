@@ -1,5 +1,18 @@
-### R1.35 (Release is planned 15-06-2017)
+### R1.37 (Release is planned 29-06-2017)
 🙈
+
+### R1.36 (Released 16-06-2017)
+* improve time of launching smartlock and LaunchActivity
+* remove black screens between splash and launch screens
+* introduce quality of video in player
+  * database is reworked internally. Urls are saved, when step is loaded
+  * do not delete from disk, when file is not found
+* fix appindexing of steps: now only selected step is indexed.
+* improve steps screen performance (need more improvements)
+  * do not allocate memory for some strings constant
+* Development
+  * remove otto (event bus) partially
+  * make comments activity more readable, fix bug, when new comment form was opened inorrectly on some devices
 ### R1.35 (Released 31-05-2017)
 * Reduce size of .apk
   * turn on ProGuard
