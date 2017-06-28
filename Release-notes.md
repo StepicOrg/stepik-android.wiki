@@ -1,5 +1,16 @@
-### R1.37 (Release is planned 29-06-2017)
+### R1.39 (Release is planned 27-07-2017)
 🙈
+
+### R1.38 (Release is skipped, the developer's vacation)
+
+### R1.37 (Released 28-06-2017)
+* fix button selection on Android 5
+* fix bug with deep linking, when course is not changed on section screen
+* reduce number of requests, when submissions are loading
+* completely remove Otto (event bus)
+* **add Rate dialog**
+* fix broken support in app (stepik.help was redirected to new address at the beginning of June)
+* set up signing configs for CI
 
 ### R1.36 (Released 16-06-2017)
 * improve time of launching smartlock and LaunchActivity
