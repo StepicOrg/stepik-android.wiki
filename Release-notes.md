@@ -1,5 +1,10 @@
-### R1.39 (Release is planned 27-07-2017)
-🙈
+### R2.0 (1.40) (Release is planned 10-08-2017)
+🙈 (surprises)
+
+### R1.39 (Released 26-07-2017)
+* show app name instead of the label of the activity, when user tries to open the app by link
+* get video duration from the server
+* fix bug, when empty steps were shown incorrectly (+ rotation problem)
 
 ### R1.38 (Release is skipped, the developer's vacation)
 
