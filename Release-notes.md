@@ -1,7 +1,7 @@
-### R2.0 (1.40) (Release is planned 07-09-2017)
+### R1.42 (Release is planned 07-09-2017)
 🙈
 
-### R.1.41 (released 24-08-2017)
+### R1.41 (released 24-08-2017)
 * New designed profile
 * New icons in action bars (color and size)
 * New bottom navigation
