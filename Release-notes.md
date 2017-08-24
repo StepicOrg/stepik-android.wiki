@@ -1,5 +1,18 @@
-### R2.0 (1.40) (Release is planned 10-08-2017)
-🙈 (surprises)
+### R2.0 (1.40) (Release is planned 07-09-2017)
+🙈
+
+### R.1.41 (released 24-08-2017)
+* New designed profile
+* New icons in action bars (color and size)
+* New bottom navigation
+* fix memory leak of sections activity
+* Logout from profile, not from main screen
+* Add again leak canary
+* Color for edit text (Android O)
+* Add e-mail to vk sign up
+
+### R2.0 (1.40) (Release was planned 10-08-2017)
+It is not released
 
 ### R1.39 (Released 26-07-2017)
 * show app name instead of the label of the activity, when user tries to open the app by link
