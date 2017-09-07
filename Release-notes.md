@@ -1,5 +1,11 @@
-### R1.42 (Release is planned 07-09-2017)
+### R1.43 (Release is planned 21-09-2017)
 🙈
+### R1.42 (Released 07-09-2017)
+* Notification Channels
+* New course widgets
+* Fill email on Sign In screen, when social provider's email is already used
+* Certificates in bottom menu
+
 
 ### R1.41 (released 24-08-2017)
 * New designed profile
