@@ -1,5 +1,25 @@
-### R1.43 (Release is planned 21-09-2017)
+### R1.44 (Release is planned 05-10-2017)
 🙈
+
+### R1.43 (Release is planned 21-09-2017)
+**Description List**:
+* firebase library was updated
+* autoscroll in Profile is fixed (Android O)
+* add code quality tools
+  * code coverage report with jacoco and codecov.io
+  * PMD
+  * findbugs
+  * lint report (CI)
+  * checkstyle
+* Html in Profile (field 'Info')
+* build dimensions were optimized
+* **New Sign In/Sign Up screens**
+* [external player is not working](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-1443)
+* [Rate dialog layout fix](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-1473)
+
+
+
+
 ### R1.42 (Released 07-09-2017)
 * Notification Channels
 * New course widgets
