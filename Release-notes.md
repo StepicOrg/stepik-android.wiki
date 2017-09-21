@@ -1,7 +1,7 @@
 ### R1.44 (Release is planned 05-10-2017)
 🙈
 
-### R1.43 (Release is planned 21-09-2017)
+### R1.43 (Released 21-09-2017)
 **Description List**:
 * firebase library was updated
 * autoscroll in Profile is fixed (Android O)
