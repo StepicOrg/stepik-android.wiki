@@ -1,5 +1,19 @@
-### R1.44 (Release is planned 05-10-2017)
+### R1.45 (Release is planned 19-10-2017)
 🙈
+
+### R1.44 (Release is planned 05-10-2017)
+* Home Screen
+  * Fast continue last lesson from 1st course (by local activity)
+  * My Courses in Carousel
+  * Popular Courses in Carousel
+* Extract Smartlock (dev)
+* Add course list model (dev)
+* Make My courses and Popular Lists faster (now we load 2 page in queue, when user scroll to Loading)
+* Fix 0p downloading, now we cancel downloading and show toast
+* update ExoPlayer (video playback was improved)
+* do not hide control panel, when user change the speed of playback in player
+* add created submission analytic
+* improve analytic about streak notifications
 
 ### R1.43 (Released 21-09-2017)
 **Description List**:
