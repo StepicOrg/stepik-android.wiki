@@ -1,7 +1,7 @@
 ### R1.45 (Release is planned 19-10-2017)
 🙈
 
-### R1.44 (Release is planned 05-10-2017)
+### R1.44 (Released 05-10-2017)
 * Home Screen
   * Fast continue last lesson from 1st course (by local activity)
   * My Courses in Carousel
