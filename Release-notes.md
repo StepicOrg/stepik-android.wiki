@@ -1,5 +1,28 @@
-### R1.45 (Release is planned 19-10-2017)
+### R1.46 (Release is planned 02-11-2017)
 🙈
+### R1.45 (Release was planned 19-10-2017, but released 20-10-2017)
+* remove some analytic events for filters
+* selectable text in steps (API >= 19)
+* support iframe in steps (it is showing in webview now)
+* **Code quiz**
+  * code editor with highlighting
+  * toolbar with most frequent symbols
+  * stepik code quiz model
+    * time and memory limits
+    * samples
+    * languages
+    * code templates
+  * analytic for code quiz and code submissions
+  * attempts is stored in database locally
+  * code analyzer
+    * highlight current line
+    * highlight paired brackets
+    * auto indent after enter to new line
+    * move a closing bracket to new line after user clicks `return` between two mirroring brackets
+    * auto quotes
+* Avoid using kotlinx for adapters, because of it is not caching calls of `findViewById`
+* fix bug, when notification settings screen was not closable
+
 
 ### R1.44 (Released 05-10-2017)
 * Home Screen
