@@ -1,5 +1,17 @@
-### R1.47 (Release is planned 16-11-2017)
+### R1.48 (Release is planned 01-12-2017)
 🙈
+
+### R1.47 (Released 16-11-2017)
+* code editor autocomplete
+* progresses in my courses
+* course rating
+* fix main screen crash on dropping
+* Catalog screen
+  * language filter
+  * course collecitons
+  * loading placeholder
+* search with suggestions (api + database)
+* improve publishing progress, when videos are loading
 
 ### R1.46 (Released 02-11-2017)
 * streak notifications are not disabled longer
