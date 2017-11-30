@@ -1,5 +1,23 @@
-### R1.48 (Release is planned 01-12-2017)
+### R1.49 (Release is planned 15-12-2017)
 🙈
+### R1.48 (10% was 30-11-2017, 100% 04-12-2017)
+* new `Continue learning` with progress and standard image component 
+* tags in catalog
+* headers for course collections in list
+* fix crash on rotation in course collections list
+* show dialog about notification right after success login
+* show current streak count on top of Home screen.
+* move development to Android Studio 3.0
+* remove old errors about "No internet connection" from analytic
+* remove some unused or not logged events from analytic
+* fix bug, when playing quality was cached not correctly
+* add supporting of sql step
+* refactor splash screen, avoid creating a lot of threads on starting up
+* update yandex app metrica due to crash on swiping steps
+* make links in step clickable again
+* bottom navigation without text
+* expandable hint
+* fix bug with wrong delay of showing rating dialog
 
 ### R1.47 (Released 16-11-2017)
 * code editor autocomplete
