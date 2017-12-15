@@ -1,5 +1,15 @@
-### R1.49 (Release is planned 15-12-2017)
+### R1.50 (Release is planned 28-12-2017)
 🙈
+### R1.49 (10% was 15-12-2017, 100% 18-12-2017)
+* add new animated onboarding
+* add adaptive app icon
+* improve scroll of course carousels
+* improve loading of courses
+* add notification badge counter
+* add analytics to track auth errors
+* add permission request dialog to storage management screen
+* add registration remind notification for new users
+
 ### R1.48 (10% was 30-11-2017, 100% 04-12-2017)
 * new `Continue learning` with progress and standard image component 
 * tags in catalog
