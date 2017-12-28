@@ -1,6 +1,6 @@
 ### R1.51 (Release is planned 25-01-2018)
 🙈
-### R1.50 (Release is planned 28-12-2017)
+### R1.50 (5% was 28-12-2017, 100% 04-01-2018)
 * improve scroll in Steps
 * new notifications screen
 * fix crash while open video on sd card in external player on Android 7
