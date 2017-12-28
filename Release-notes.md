@@ -1,5 +1,12 @@
-### R1.50 (Release is planned 28-12-2017)
+### R1.51 (Release is planned 25-01-2018)
 🙈
+### R1.50 (Release is planned 28-12-2017)
+* improve scroll in Steps
+* new notifications screen
+* fix crash while open video on sd card in external player on Android 7
+* fix crash in code editor
+* fix issue when user can't download video if there is a file with the same name
+
 ### R1.49 (10% was 15-12-2017, 100% 18-12-2017)
 * add new animated onboarding
 * add adaptive app icon
