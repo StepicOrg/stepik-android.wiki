@@ -1,5 +1,10 @@
-### R1.51 (Release is planned 25-01-2018)
+### R1.52 (Release is planned 08-02-2018)
 🙈
+### R1.51 (10% was 25-01-2018, 100% 29-01-2018)
+* add support for adaptive courses
+* fix issues with timezones and notifications
+* fix LaTeX in choice quiz on Android 4.4
+
 ### R1.50 (5% was 28-12-2017, 100% 04-01-2018)
 * improve scroll in Steps
 * new notifications screen
