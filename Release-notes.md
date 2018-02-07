@@ -1,5 +1,9 @@
-### R1.52 (Release is planned 08-02-2018)
+### R1.53 (Release is planned 22-02-2018)
 🙈
+### R1.52 (10% was 07-02-2018, 100% 12-02-2018)
+* add gamification for adaptive courses
+* fix crash of `FastContinueFragment`
+
 ### R1.51 (10% was 25-01-2018, 100% 29-01-2018)
 * add support for adaptive courses
 * fix issues with timezones and notifications
