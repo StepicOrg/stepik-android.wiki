@@ -1,7 +1,6 @@
 ### R1.54 (Release is planned 08-03-2018)
 🙈
 ### R1.53 (10% was 23-02-2018, 100% 26-02-2018)
-🙈
 * add deep links to catalog and notifications
 * migrate support to Zendesk
 * increase timeout of requests to 60 seconds
