@@ -1,5 +1,9 @@
-### R1.54 (Release is planned 08-03-2018)
+### R1.55 (Release is planned 22-03-2018)
 🙈
+### R1.54 (10% was 07-03-2018, 100% 12-03-2018)
+* fix bug when wrong section was passed to prev/next step
+* show download error to a user when download manager reported that file was loaded but it doesn't exist within expected path
+
 ### R1.53 (10% was 23-02-2018, 100% 26-02-2018)
 * add deep links to catalog and notifications
 * migrate support to Zendesk
