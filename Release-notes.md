@@ -1,5 +1,11 @@
-### R1.55 (Release is planned 22-03-2018)
+### R1.56 (Release is planned 22-03-2018)
 🙈
+
+### R1.55 (10% was 22-03-2018, 100% 26-03-2018)
+* replace Firebase Crash Reporting with Crashlytics
+* add video path restoration logic
+* fix connectivity issues during login for some regions
+
 ### R1.54 (10% was 07-03-2018, 100% 12-03-2018)
 * fix bug when wrong section was passed to prev/next step
 * show download error to a user when download manager reported that file was loaded but it doesn't exist within expected path
