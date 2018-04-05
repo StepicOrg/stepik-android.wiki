@@ -1,5 +1,7 @@
-### R1.56 (Release is planned 22-03-2018)
+### R1.57 (Release is planned 19-04-2018)
 🙈
+### R1.56 (10% was 05-04-2018, 100% 09-04-2018)
+* refresh design of empty states
 
 ### R1.55 (10% was 22-03-2018, 100% 26-03-2018)
 * replace Firebase Crash Reporting with Crashlytics
