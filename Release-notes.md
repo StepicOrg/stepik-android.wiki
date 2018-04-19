@@ -1,5 +1,9 @@
-### R1.57 (Release is planned 19-04-2018)
+### R1.58 (Release is planned 19-04-2018)
 🙈
+### R1.57 (10% was 19-04-2018, 100% 24-04-2018)
+* fix internet typo
+* fix radio button with empty choice
+
 ### R1.56 (10% was 05-04-2018, 100% 09-04-2018)
 * refresh design of empty states
 
