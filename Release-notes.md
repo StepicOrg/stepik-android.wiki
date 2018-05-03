@@ -1,5 +1,11 @@
-### R1.58 (Release is planned 19-04-2018)
+### R1.59 (Release is planned 19-04-2018)
 🙈
+### R1.58 (10% was 03-05-2018, 100% 07-05-2018)
+* reveal real names in leaderboards
+* fix time picker dialog theme
+* add analytics to track lang widget usage
+* add analytics to track social auth issues
+
 ### R1.57 (10% was 19-04-2018, 100% 24-04-2018)
 * fix internet typo
 * fix radio button with empty choice
