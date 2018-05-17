@@ -1,5 +1,9 @@
-### R1.59 (Release is planned 19-04-2018)
+### R1.60 (Release is planned 31-05-2018)
 🙈
+### R1.59 (10% was 17-05-2018, 100% 21-05-2018)
+* open the first step after enrollment
+* add support for new quiz types in adaptive courses
+
 ### R1.58 (10% was 03-05-2018, 100% 07-05-2018)
 * reveal real names in leaderboards
 * fix time picker dialog theme
