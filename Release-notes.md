@@ -1,5 +1,7 @@
-### R1.61 (Release is planned 31-05-2018)
+### R1.62 (Release is planned 27-06-2018)
 🙈
+### R1.61 (10% was 15-06-2018, 100% 18-06-2018)
+* hide language widget in the catalog after the first session after new login where it was shown (now language of courses in the catalog could be changed in settings)
 
 ### R1.60 (10% was 31-05-2018, 100% 04-06-2018)
 * add an ability to create a personal schedule for courses
