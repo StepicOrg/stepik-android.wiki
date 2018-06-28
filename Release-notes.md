@@ -1,5 +1,10 @@
-### R1.62 (Release is planned 27-06-2018)
+### R1.63 (Release is planned 12-07-2018)
 🙈
+
+### R1.62 (10% was 28-06-2018, 100% 02-07-2018)
+* add achievements
+* add Amplitude analytic
+
 ### R1.61 (10% was 15-06-2018, 100% 18-06-2018)
 * hide language widget in the catalog after the first session after new login where it was shown (now language of courses in the catalog could be changed in settings)
 
