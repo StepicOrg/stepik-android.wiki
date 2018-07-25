@@ -1,8 +1,8 @@
 ### R1.63 (10% was 12-07-2018)
-* fix errors with "Email address already used" on auth with Google and add support of new error types #248 
-* update target SDK version to 26 #249 
-* track auth events with Amplitude #250 
-* add support for Kotlin Runnable Samples #251 
+* fix errors with "Email address already used" on auth with Google and add support of new error types
+* update target SDK version to 26
+* track auth events with Amplitude
+* add support for Kotlin Runnable Samples
 
 ### R1.62 (10% was 28-06-2018, 100% 02-07-2018)
 * add achievements
