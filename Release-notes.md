@@ -1,3 +1,7 @@
+### R1.64 (10% was 25-07-2018, 100% 30-07-2018)
+* refactor model layer
+* add AppsFlyer integration
+
 ### R1.63 (10% was 12-07-2018)
 * fix errors with "Email address already used" on auth with Google and add support of new error types
 * update target SDK version to 26
