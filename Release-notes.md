@@ -1,3 +1,7 @@
+### R1.66 (10% was 24-08-2018, 100% 27-08-2018)
+* **new downloads**
+* fix crash with obfuscated deadlines
+
 ### R1.64 (10% was 25-07-2018, 100% 30-07-2018)
 * refactor model layer
 * add AppsFlyer integration
