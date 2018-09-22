@@ -1,3 +1,6 @@
+### R1.68 (10% was 22-09-2018, 100% 24-09-2018)
+* add Stories
+
 ### R1.66 (10% was 24-08-2018, 100% 27-08-2018)
 * **new downloads**
 * fix crash with obfuscated deadlines
