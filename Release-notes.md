@@ -1,3 +1,10 @@
+### R1.70 (10% was 18-10-2018, 100% 22-10-2018)
+* improve code autocomplete for SQL
+* improve my courses loading speed 
+
+### R1.69 (10% was 05-10-2018, 100% 10-10-2018)
+* fix Kotlin Runnable Samples
+
 ### R1.68 (10% was 22-09-2018, 100% 24-09-2018)
 * add Stories
 
