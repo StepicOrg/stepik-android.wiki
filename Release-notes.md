@@ -1,3 +1,14 @@
+### R1.71 (10% was 01-11-2018, 100% 05-11-2018)
+* fix language of search
+* fix text and highlight colors of search
+* add an ability to edit code in Kotlin Playground
+* fix infinite loading in remind password dialog on empty input
+* add support for the horizontal scroll in Kotlin Playground
+* fix clip on expand button in Kotlin Playground
+* fix crash on file transfer on API lower than 24
+* **fix scroll position being reset on configuration changes on lesson screen** 
+* **fix `WebView` state being lost on configuration changes on lesson screen**
+
 ### R1.70 (10% was 18-10-2018, 100% 22-10-2018)
 * improve code autocomplete for SQL
 * improve my courses loading speed 
