@@ -1,5 +1,5 @@
 ### R1.72 (5% was 15-11-2018, 100% 19-11-2018)
-* add support for achievements notifications #288 
+* add support for achievements notifications
 * fix several issues with step text
 
 ### R1.71 (10% was 01-11-2018, 100% 05-11-2018)
