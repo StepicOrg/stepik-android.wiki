@@ -1,3 +1,10 @@
+### R1.75 (5% was 10-01-2019, 100% 14-01-2019)
+* **new course screen**
+* remove AppsFlyer
+* add Branch
+* add Stetho for tester's build 
+* A/B test for registration push
+
 ### R1.72 (5% was 15-11-2018, 100% 19-11-2018)
 * add support for achievements notifications
 * fix several issues with step text
