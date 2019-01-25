@@ -1,3 +1,8 @@
+### R1.76 (5% was 25-01-2019, 100% 28-01-2019)
+* add course in-app purchases
+* stability improvements
+* update ExoPlayer
+
 ### R1.75 (5% was 10-01-2019, 100% 14-01-2019)
 * **new course screen**
 * remove AppsFlyer
