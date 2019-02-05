@@ -1,3 +1,10 @@
+### R1.77 (5% was 05-02-2019, 100% 11-02-2019)
+* fix achievements localization
+* fix video player issues
+* filter paid courses before `course-payments` request
+* restore old continue learning flow 
+* fix local notifications for Android 8+
+
 ### R1.76 (5% was 25-01-2019, 100% 28-01-2019)
 * add course in-app purchases
 * stability improvements
