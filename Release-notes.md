@@ -1,3 +1,12 @@
+### R1.77 (5% was 22-02-2019, 100% 25-02-2019)
+* fix "Open in web" button for paid courses
+* add course reviews tab
+* remove auth push ab test
+* fix stories issues
+* add compatibility with new wysiwyg
+* add retention notifications
+* update Glide to v4 
+
 ### R1.77 (5% was 05-02-2019, 100% 11-02-2019)
 * fix achievements localization
 * fix video player issues
