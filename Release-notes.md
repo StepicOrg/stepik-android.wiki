@@ -1,3 +1,17 @@
+### R1.79 (5% was 07-03-2019, 100% 11-03-2019)
+* add ability to export schedule to system calendar
+* add KtLint
+* add achievements a/b
+* add step image caching
+* add personal deadlines a/b
+* fix `Sku` serialization
+* fix course progresses in course lists
+* fix video playback restart on orientation change 
+* add analytics
+* add app bundle 
+* add auto resolving of relative paths in Glide
+
+
 ### R1.78 (5% was 22-02-2019, 100% 25-02-2019)
 * fix "Open in web" button for paid courses
 * add course reviews tab
