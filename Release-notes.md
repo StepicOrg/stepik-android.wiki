@@ -1,3 +1,9 @@
+### R1.80 (5% was 25-03-2019, 100% 27-03-2019)
+* fix feedback form 
+* add a/b test for video in course description
+* improve code scroll  
+* fix calendar export 
+
 ### R1.79 (5% was 07-03-2019, 100% 11-03-2019)
 * add ability to export schedule to system calendar
 * add KtLint
