@@ -1,3 +1,9 @@
+### R1.81 (5% was 05-04-2019, 100% 08-04-2019)
+* add A/B test with comments tooltip 
+* fix stories memory leak
+* add profile edit
+* fix audio playback in WebView
+
 ### R1.80 (5% was 25-03-2019, 100% 27-03-2019)
 * fix feedback form 
 * add a/b test for video in course description
