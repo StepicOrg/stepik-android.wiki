@@ -1,3 +1,13 @@
+### R1.82 (5% was 22-04-2019, 100% 24-04-2019)
+* fix fullscreen code change
+* change icon color to black
+* remove personal deadlines ab
+* restart achievements ab #349
+* fix achievements push notifications
+* fix catalog recycling
+* add ability to write course reviews
+* disable IAP 
+
 ### R1.81 (5% was 05-04-2019, 100% 08-04-2019)
 * add A/B test with comments tooltip 
 * fix stories memory leak
