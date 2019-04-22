@@ -2,7 +2,7 @@
 * fix fullscreen code change
 * change icon color to black
 * remove personal deadlines ab
-* restart achievements ab #349
+* restart achievements ab
 * fix achievements push notifications
 * fix catalog recycling
 * add ability to write course reviews
