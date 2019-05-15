@@ -1,3 +1,8 @@
+### R1.83 (5% was 15-05-2019, 100% 20-05-2019)
+* fix date serialisations issues 
+* fix buy in web action 
+* keep 1 min buffer of watched content 
+
 ### R1.82 (5% was 22-04-2019, 100% 24-04-2019)
 * fix fullscreen code change
 * change icon color to black
