@@ -1,3 +1,7 @@
+### R1.84 (5% was 06-06-2019)
+* notifications refactor
+* new lesson container
+
 ### R1.83 (5% was 15-05-2019, 100% 20-05-2019)
 * fix date serialisations issues 
 * fix buy in web action 
