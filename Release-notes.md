@@ -1,3 +1,8 @@
+### R1.85 (5% was 19-06-2019)
+* fix course ratings on main screen
+* disable MailRu login
+* replace zendesk with support email
+
 ### R1.84 (5% was 06-06-2019)
 * notifications refactor
 * new lesson container
