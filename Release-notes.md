@@ -1,3 +1,9 @@
+### R1.86 (5% was 02-07-2019)
+* fix step's images aspect ratio
+* update step container and migrate text step
+* add social links 
+* migrate video step
+
 ### R1.85 (5% was 19-06-2019)
 * fix course ratings on main screen
 * disable MailRu login
