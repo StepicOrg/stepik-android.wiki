@@ -1,3 +1,9 @@
+### R1.87 (5% was 15-07-2019)
+* new text quizes 
+* add LaTeX support for step quiz hint
+* add data layer for comments
+* new choice quiz
+
 ### R1.86 (5% was 02-07-2019)
 * fix step's images aspect ratio
 * update step container and migrate text step
