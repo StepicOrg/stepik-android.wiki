@@ -1,3 +1,23 @@
+### R1.89 (5% was 09-08-2019)
+* removed all the remaining ab tests
+* merge section dates with deadlines
+* drop SDK 15 support 
+* remove fill blanks quiz support
+* add time to complete in lessons list
+* add rating dialog to new step container
+* add local submissions
+* fix tooltips 
+* switch to KaTeX 
+* minify hightlight.js
+* fix empty reviews for enrolled courses
+* handle links in choice options
+* update lesson info tooltip
+* add streak dialog to new step container
+* add peer review to new step container
+* fix step error handling
+* handle links in hints
+* add next button to new step container
+
 ### R1.87 (5% was 15-07-2019)
 * new text quizes 
 * add LaTeX support for step quiz hint
