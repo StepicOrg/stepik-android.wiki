@@ -1,3 +1,15 @@
+### R1.90 (5% was 23-08-2019)
+* redesign sorting quiz
+* fix evaluation animation on Android 4
+* move certificates to profile
+* set default streak reminder time
+* remove table quiz support
+* redesign matching quiz
+* optimize request for personal deadlines
+* update ktlint
+* redesign course list items
+* redesign unsupported quiz
+
 ### R1.89 (5% was 09-08-2019)
 * removed all the remaining ab tests
 * merge section dates with deadlines
