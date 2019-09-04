@@ -1,3 +1,9 @@
+### R1.91 (5% was 04-09-2019)
+* fix number quiz input
+* add firebase performance SDK 
+* add PyCharm quiz support 
+* fix crashes in choice quiz
+
 ### R1.90 (5% was 23-08-2019)
 * redesign sorting quiz
 * fix evaluation animation on Android 4
