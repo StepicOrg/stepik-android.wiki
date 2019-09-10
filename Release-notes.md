@@ -1,3 +1,10 @@
+### R1.92 (5% was 10-09-2019)
+* update fullscreen code quiz
+* update sql challenge
+* update cards margins in catalog
+* refactor fullscreen button in video
+* fetch course reviews in background
+
 ### R1.91 (5% was 04-09-2019)
 * fix number quiz input
 * add firebase performance SDK 
