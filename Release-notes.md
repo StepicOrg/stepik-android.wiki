@@ -1,3 +1,10 @@
+### R1.93 (5% was 17-09-2019)
+* update progress count in courses
+* improve catalog tiles
+* add user id to profile & email to settings
+* migrate to support fonts
+* update comments UI
+
 ### R1.92 (5% was 10-09-2019)
 * update fullscreen code quiz
 * update sql challenge
