@@ -1,3 +1,15 @@
+### R1.94 (5% was 24-09-2019)
+* fix code instructions visibility 
+* hide achievements and certificates for organisations 
+* improve settings headers 
+* update video quality dialog  
+* add titles to main tabs 
+* add ability to change text size in steps
+* add remove video dialog
+* add points text 
+* add downloads sizes 
+* restore submissions analytics 
+
 ### R1.93 (5% was 17-09-2019)
 * update progress count in courses
 * improve catalog tiles
