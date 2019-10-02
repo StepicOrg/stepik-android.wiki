@@ -1,3 +1,10 @@
+### R1.95 (5% was 02-10-2019)
+* improve download all button
+* improve comments
+* add logs for download errors
+* add analytics for font size changes 
+* add course content loading trace
+
 ### R1.94 (5% was 24-09-2019)
 * fix code instructions visibility 
 * hide achievements and certificates for organisations 
