@@ -1,3 +1,8 @@
+### R1.96 (5% was 08-10-2019)
+* add steps autoplay #453
+* handle disable state and single lang code quiz #454 
+* multiple ui improvements #455 
+
 ### R1.95 (5% was 02-10-2019)
 * improve download all button
 * improve comments
