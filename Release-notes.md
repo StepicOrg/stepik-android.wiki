@@ -1,3 +1,8 @@
+### R1.97 (5% was 15-10-2019)
+* migrate to AndroidX
+* add analytics for home screen tabs
+* move quality setting in video player into toolbar
+
 ### R1.96 (5% was 08-10-2019)
 * add steps autoplay
 * handle disable state and single lang code quiz
