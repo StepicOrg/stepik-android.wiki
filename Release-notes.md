@@ -6,6 +6,10 @@
 * improve download course title
 * add an ability to view solutions for step
 
+### R1.98 (5% was 22-10-2019)
+* change default quality of video to 720p
+* rework downloads screen
+
 ### R1.97 (5% was 15-10-2019)
 * migrate to AndroidX
 * add analytics for home screen tabs
