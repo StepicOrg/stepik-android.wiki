@@ -1,3 +1,11 @@
+### R1.99 (5% was 29-10-2019)
+* add an ability to edit step text
+* speed up syllabus loading with batch loading
+* improve video downloader errors
+* improve course lists clickability
+* improve download course title
+* add an ability to view solutions for step
+
 ### R1.97 (5% was 15-10-2019)
 * migrate to AndroidX
 * add analytics for home screen tabs
