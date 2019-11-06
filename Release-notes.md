@@ -1,3 +1,8 @@
+### R1.100 (5% was 06-11-2019)
+* handle downloaded courses without content
+* load units progresses in parallel
+* add flipper debugger
+
 ### R1.99 (5% was 29-10-2019)
 * add an ability to edit step text
 * speed up syllabus loading with batch loading
