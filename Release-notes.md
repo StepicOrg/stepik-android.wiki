@@ -1,3 +1,9 @@
+### R1.101 (5% was 12-11-2019)
+* fix tab font bug
+* add submissions list for step
+* preserving discussion order
+* add ability to post solutions 
+
 ### R1.100 (5% was 06-11-2019)
 * handle downloaded courses without content
 * load units progresses in parallel
