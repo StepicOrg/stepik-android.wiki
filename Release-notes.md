@@ -1,3 +1,9 @@
+### R1.102 (5$ was 20-11-2019)
+* show cached course content before loading
+* add attempts caching 
+* show table quiz submissions
+* add deep link to solutions 
+
 ### R1.101 (5% was 12-11-2019)
 * fix tab font bug
 * add submissions list for step
