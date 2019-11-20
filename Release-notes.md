@@ -1,4 +1,4 @@
-### R1.102 (5$ was 20-11-2019)
+### R1.102 (5% was 20-11-2019)
 * show cached course content before loading
 * add attempts caching 
 * show table quiz submissions
