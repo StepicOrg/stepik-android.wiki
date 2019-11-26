@@ -1,3 +1,8 @@
+### R1.103 (5% was 26-11-2019)
+* fix crash in notifications lists
+* add ability to remove downloads
+* finish remote layer refactor
+
 ### R1.102 (5% was 20-11-2019)
 * show cached course content before loading
 * add attempts caching 
