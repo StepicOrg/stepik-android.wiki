@@ -1,3 +1,8 @@
+### R1.104(5% was 03-12-2019)
+* clean up notification delegates
+* add step solutions statistics to step with ab test 
+* fix adaptive course recommendations
+
 ### R1.103 (5% was 26-11-2019)
 * fix crash in notifications lists
 * add ability to remove downloads
