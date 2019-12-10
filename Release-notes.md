@@ -1,11 +1,11 @@
-### R1.105(5% was 10-12-2019)
+### R1.105 (5% was 10-12-2019)
 * add user id & amplitude logs to crashlytics
 * handle crash in custom web view for API 21 & 22
 * fix new search bar crash in Android 4
 * auth api requests fixed
 * new profile
 
-### R1.104(5% was 03-12-2019)
+### R1.104 (5% was 03-12-2019)
 * clean up notification delegates
 * add step solutions statistics to step with ab test 
 * fix adaptive course recommendations
