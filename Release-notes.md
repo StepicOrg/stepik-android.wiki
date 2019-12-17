@@ -1,4 +1,4 @@
-### R1.105 (5% was 17-12-2019)
+### R1.106 (5% was 17-12-2019)
 * fix transaction crashes in steps
 * added certificates block to profile
 * courses block in profile and new course items placeholders
