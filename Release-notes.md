@@ -1,3 +1,10 @@
+### R1.105 (5% was 17-12-2019)
+* fix transaction crashes in steps
+* added certificates block to profile
+* courses block in profile and new course items placeholders
+* fetch step text from remote in edit screen
+* added teacher course count analytics
+
 ### R1.105 (5% was 10-12-2019)
 * add user id & amplitude logs to crashlytics
 * handle crash in custom web view for API 21 & 22
