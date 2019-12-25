@@ -1,3 +1,10 @@
+### R1.107 (5% was 25-12-2019)
+* Transferred billing into separate module
+* Added storage info to downloads screen
+* Removed catalog ab test and old search bar
+* Removed old profile code
+* Added profile loading placeholder
+
 ### R1.106 (5% was 17-12-2019)
 * fix transaction crashes in steps
 * added certificates block to profile
