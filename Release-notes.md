@@ -1,3 +1,10 @@
+### R1.108 (5% was 14-01-2020)
+* Fix crash on token renewal
+* Add handle for Xiaomi Mi 2A crash in system download manager
+* Add analytics to profile stats clicks 
+* Fix smartlock prompt
+* Fix lesson teacher notification bug
+
 ### R1.107 (5% was 25-12-2019)
 * Transferred billing into separate module
 * Added storage info to downloads screen
