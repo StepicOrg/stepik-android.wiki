@@ -1,3 +1,10 @@
+### R1.109 (5% was 22-01-2020)
+* Handle not issuing certificates #533
+* Fix course review autoload #534 
+* Refactor latex view #535 
+* Add night mode analytics #537 
+
+
 ### R1.108 (5% was 14-01-2020)
 * Fix crash on token renewal
 * Add handle for Xiaomi Mi 2A crash in system download manager
