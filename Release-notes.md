@@ -1,3 +1,9 @@
+### R1.111 (5% was 07-02-2020)
+* New course header added 
+* Offline solutions added
+* FAB blocking dislike button fixed
+* Show videoplayer content in multiscreen mode
+
 ### R1.110 (5% was 29-01-2020)
 * Code layout crash fixes
 * Added amplitude analytics to downloads
