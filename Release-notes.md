@@ -1,3 +1,10 @@
+### R1.112 (5% was 13-02-2020)
+* Handle exam lessons
+* Dismiss opened image via swipe
+* Handle deferred auth ab test
+* Handle unauthorized state in profile tab
+* Handle unauthorized state in notification tab
+
 ### R1.111 (5% was 07-02-2020)
 * New course header added 
 * Offline solutions added
