@@ -1,3 +1,6 @@
+### R1.113 (5% was 20-02-2020)
+* Added run code
+
 ### R1.112 (5% was 13-02-2020)
 * Handle exam lessons
 * Dismiss opened image via swipe
