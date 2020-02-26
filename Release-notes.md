@@ -1,3 +1,10 @@
+### R1.114(5% was 26-02-2020)
+* Added step counter to lesson toolbar
+* Added prompt to post solution, if none were posted 
+* Refactored login feature presentation layer
+* Added run code support to SQL quiz 
+* Highlight stderr output in run code
+
 ### R1.113 (5% was 20-02-2020)
 * Added run code
 
