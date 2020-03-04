@@ -1,3 +1,6 @@
+### R1.115 (5% was 04-03-2020)
+* Registration fix
+
 ### R1.114 (5% was 26-02-2020)
 * Added step counter to lesson toolbar
 * Added prompt to post solution, if none were posted 
