@@ -1,3 +1,6 @@
+### R1.117 (5% was 25-03-2020)
+* Allow clear text traffic
+
 ### R1.116 (5% was 18-03-2020)
 * Fixed auth through VK in Android 4, 5, 6
 
