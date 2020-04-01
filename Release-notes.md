@@ -1,4 +1,7 @@
-### R.117.1 (50% was 31-03-2020)
+### R1.118 (10% was 01-04-2020)
+* Log registration and auth errors
+
+### R1.117.1 (50% was 31-03-2020)
 * Branch update
 * Step navigation crash fix
 
