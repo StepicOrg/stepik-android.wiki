@@ -1,3 +1,7 @@
+### R1.119 (5% was 08-04-2020)
+* Fix section access for testers
+* Add `is_ar_supported` property to Amplitude
+
 ### R1.118 (10% was 01-04-2020)
 * Log registration and auth errors
 
