@@ -1,3 +1,7 @@
+### R1.120 (5% was 20-04-2020)
+* Fix tables in step 
+* Course list refactor
+
 ### R1.119 (5% was 08-04-2020)
 * Fix section access for testers
 * Add `is_ar_supported` property to Amplitude
