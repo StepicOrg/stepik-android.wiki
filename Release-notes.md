@@ -1,3 +1,16 @@
+### R1.121 (5% was 27-04-2020)
+* Added Buy course pressed event to Amplitude analytics
+* Added Course preview screen opened event to Amplitude analytics
+* Added course purchase price AB Test in course preview screen
+* Handle newlines in comments text and capitalize first letter of every sentence when inputting comment 
+* Handle assistant and moderator user roles in comment badges
+* Handle AR in steps
+* Added Dark mode
+* Added Dark mode switch
+* Fix okhttp crash on start
+* Fix menu items on main screen
+* Handle empty state of course list when enrolling/leaving courses
+
 ### R1.120 (5% was 20-04-2020)
 * Fix tables in step 
 * Course list refactor
