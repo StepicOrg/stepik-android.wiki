@@ -1,3 +1,8 @@
+### R1.122 (5% was 30-04-2020)
+* Fix course reviews avatars 
+* Added course info user courses actions 
+* Fix video activity crash
+
 ### R1.121 (5% was 27-04-2020)
 * Added Buy course pressed event to Amplitude analytics
 * Added Course preview screen opened event to Amplitude analytics
