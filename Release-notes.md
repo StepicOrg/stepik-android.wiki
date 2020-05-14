@@ -1,3 +1,11 @@
+### R1.123 (5% was 14-05-2020)
+* Adaptive course card click fix 
+* Handle block quotes in webview 
+* Add placeholder to Profile courses 
+* Mirror events in AppMetrica 
+* Fix run code crash in Android 5 
+* Fix registration cookies
+
 ### R1.122 (5% was 30-04-2020)
 * Fix course reviews avatars 
 * Added course info user courses actions 
