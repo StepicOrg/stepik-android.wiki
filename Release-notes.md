@@ -1,3 +1,13 @@
+### R1.125 (5% was 28-05-2020)
+* Steps score decimals fix 
+* SVG image preview
+* Handle interntal deeplinks 
+* Handle authorization through magic links when opening webview
+
+### R1.124 (5% was 21-05-2020)
+* open course purchases in in-app WebView
+* add detailed analytics for course views
+
 ### R1.123 (5% was 14-05-2020)
 * Adaptive course card click fix 
 * Handle block quotes in webview 
