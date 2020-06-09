@@ -1,3 +1,7 @@
+### R1.126 (5% was 09-06-2020)
+* Add Favorites and Archived tabs to user courses; Optimize loading speed of user courses;
+* Add Fill Blanks quiz
+
 ### R1.125 (5% was 28-05-2020)
 * Steps score decimals fix 
 * SVG image preview
