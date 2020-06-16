@@ -1,3 +1,11 @@
+### R1.127 (5% was 16-06-2020)
+* Update download icon
+* Fix analytic event duplication
+* Load course collections from cache
+* Update enrollment state after course purchase
+* Course search caching
+* Update lesson model upon course enrolment
+
 ### R1.126 (5% was 09-06-2020)
 * Add Favorites and Archived tabs to user courses; Optimize loading speed of user courses;
 * Add Fill Blanks quiz
