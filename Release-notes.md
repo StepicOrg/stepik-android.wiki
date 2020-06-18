@@ -1,3 +1,9 @@
+### R1.128 (5% was 18-06-2020)
+* Add demo lessons support in paid courses
+* Update course cards design
+* Show more course cards on big screens in vertical lists
+* Show more course cards in horizontal lists
+
 ### R1.127 (5% was 16-06-2020)
 * Update download icon
 * Fix analytic event duplication
