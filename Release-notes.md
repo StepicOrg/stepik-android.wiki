@@ -1,3 +1,8 @@
+### R1.129 (5% was 26-06-2020)
+* migrate to new course lists api 
+* fix course swipe to refresh 
+
+
 ### R1.128 (5% was 18-06-2020)
 * Add demo lessons support in paid courses
 * Update course cards design
