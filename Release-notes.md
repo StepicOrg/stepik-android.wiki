@@ -1,3 +1,9 @@
+### R1.131 (5% was 09-07-2020)
+* Fix crop of fill blanks quiz 
+* Show submissions for fill blanks
+* Drop Fabric library, update Firebase dependencies, send A/B group to Firebase & AppMetrica
+* Update catalog popular filter
+
 ### R1.130 (5% was 02-07-2020)
 * Add user courses for course items
 * Handle guests in comments
