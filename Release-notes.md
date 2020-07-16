@@ -1,3 +1,6 @@
+### R1.132 (5% was 16-07-2020)
+* Added course list queries caching
+
 ### R1.131 (5% was 09-07-2020)
 * Fix crop of fill blanks quiz 
 * Show submissions for fill blanks
