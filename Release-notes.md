@@ -1,3 +1,8 @@
+### R1.133 (5% was 23-07-2020)
+* Add prices to course cards
+* Add section and unit to lesson title 
+* Builds for `release` and `dev`
+
 ### R1.132 (5% was 16-07-2020)
 * Added course list queries caching
 
