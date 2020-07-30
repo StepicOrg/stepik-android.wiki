@@ -1,3 +1,8 @@
+### R1.134 (5% was 30-07-2020)
+* Fix email addresses repository 
+* Added checkmarks to passed steps 
+* Added FABs to run code and send code
+
 ### R1.133 (5% was 23-07-2020)
 * Add prices to course cards
 * Add section and unit to lesson title 
