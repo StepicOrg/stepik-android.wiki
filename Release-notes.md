@@ -1,3 +1,8 @@
+### R1.135 (5% was 10-08-2020)
+* In app purchases AB Test 
+* Fix lessons caching
+* Add metrics service
+
 ### R1.134 (5% was 30-07-2020)
 * Fix email addresses repository 
 * Added checkmarks to passed steps 
