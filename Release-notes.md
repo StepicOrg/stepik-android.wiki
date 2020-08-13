@@ -1,3 +1,7 @@
+### R1.136 (5% was 13-08-2020)
+* Updated step icon drawables
+* Launched purchase reminder AB test
+
 ### R1.135 (5% was 10-08-2020)
 * In app purchases AB Test 
 * Fix lessons caching
