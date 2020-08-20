@@ -1,3 +1,8 @@
+### R1.137 (5% was 20-08-2020)
+* Update download error 
+* Handle deeplink crashes 
+* Add "Try for Free" button
+
 ### R1.136 (5% was 13-08-2020)
 * Updated step icon drawables
 * Launched purchase reminder AB test
