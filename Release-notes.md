@@ -1,3 +1,7 @@
+### R.138 (5% was 27-08-2020)
+* Update purchase reminder analytics
+* Focus keyboard when writing new comment
+
 ### R1.137 (5% was 20-08-2020)
 * Update download error 
 * Handle deeplink crashes 
