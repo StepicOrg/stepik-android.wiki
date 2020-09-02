@@ -1,4 +1,10 @@
-### R.138 (5% was 27-08-2020)
+### R1.139 (5% was 02-09-2020)
+* Cache course payments
+* Update stepwrapper when step from remote has updated block
+* Fix course analytics source
+* Fix snackbar crash
+
+### R1.138 (5% was 27-08-2020)
 * Update purchase reminder analytics
 * Focus keyboard when writing new comment
 
