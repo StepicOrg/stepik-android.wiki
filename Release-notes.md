@@ -1,3 +1,7 @@
+### R1.140 (5% was 10-09-2020)
+* Migrate to Kotlin 1.4
+* Course migration error added
+
 ### R1.139 (5% was 02-09-2020)
 * Cache course payments
 * Update stepwrapper when step from remote has updated block
