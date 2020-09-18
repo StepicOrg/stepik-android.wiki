@@ -1,3 +1,6 @@
+### R1.141 (5% was 18-09-2020)
+* Recommended pagination fix
+
 ### R1.140 (5% was 10-09-2020)
 * Migrate to Kotlin 1.4
 * Course migration error added
