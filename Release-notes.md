@@ -1,3 +1,7 @@
+### R1.142 (5% was 24-09-2020)
+* Fix search suggestions 
+* Add floating video player
+
 ### R1.141 (5% was 18-09-2020)
 * Recommended pagination fix
 
