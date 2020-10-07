@@ -1,3 +1,6 @@
+### R1.144 (5% was 07-10-2020)
+* Update stories UI
+
 ### R1.142 (5% was 24-09-2020)
 * Fix search suggestions 
 * Add floating video player
