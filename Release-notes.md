@@ -1,3 +1,7 @@
+### R1.145 (5% was 16-10-2020)
+* Add peer review feature
+* Remove user courses query in course lists
+
 ### R1.144 (5% was 07-10-2020)
 * Update stories UI
 
