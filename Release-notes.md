@@ -1,3 +1,9 @@
+### R1.146 (5% was 22-10-2020)
+* Bump target sdk to version 29 
+* Optimize RoundedBorderMaskView 
+* Add in app review dialog
+* Add course list filtering in queries and search
+
 ### R1.145 (5% was 16-10-2020)
 * Add peer review feature
 * Remove user courses query in course lists
