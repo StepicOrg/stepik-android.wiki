@@ -1,3 +1,7 @@
+### R1.147 (5% was 02-10-2020)
+* Increase build speed 
+* Add visited courses
+
 ### R1.146 (5% was 22-10-2020)
 * Bump target sdk to version 29 
 * Optimize RoundedBorderMaskView 
