@@ -1,6 +1,6 @@
 ### R1.149 (5% was 12-11-2020)
 * Added table quiz 
-* [Fixed](https://github.com/StepicOrg/stepik-android/commit/011bc3c730f67cd070f8516f32e07ac1adaa3f66) pagination in search lists
+* Fixed pagination in search lists
 
 ### R1.148 (5% was 09-11-2020)
 * Filter stories by platform
