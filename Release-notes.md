@@ -1,3 +1,8 @@
+### R1.150 (5% was 19-11-2020)
+* Fix crash in settings
+* Add embedded parameter to in app webview 
+* Handle deeplink to course list
+
 ### R1.149 (5% was 12-11-2020)
 * Added table quiz 
 * Fixed pagination in search lists
