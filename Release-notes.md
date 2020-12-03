@@ -1,3 +1,7 @@
+### R1.152 (5% was 03-12-2020)
+* Update adaptive url
+* Fix vk auth
+
 ### R1.150 (5% was 19-11-2020)
 * Fix crash in settings
 * Add embedded parameter to in app webview 
