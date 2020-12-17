@@ -1,3 +1,9 @@
+### R1.154 (5% was 17-12-2020)
+* Fix profile menu
+
+### R1.153 (5% was 10-12-2020)
+* Keep course query params on buy pressed
+
 ### R1.152 (5% was 03-12-2020)
 * Update adaptive url
 * Fix vk auth
