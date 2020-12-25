@@ -1,3 +1,9 @@
+### R1.155 (5% was 25-12-2020)
+* Add stories reactions
+* New catalog
+* Add new course search filters
+* Support disabled steps
+
 ### R1.154 (5% was 17-12-2020)
 * Fix profile menu
 
