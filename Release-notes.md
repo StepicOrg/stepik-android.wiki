@@ -1,3 +1,7 @@
+### R1.156 (5% was 15-12-2020)
+* Review notification fix
+* Remove old catalog code
+
 ### R1.155 (5% was 25-12-2020)
 * Add stories reactions
 * New catalog
