@@ -1,3 +1,14 @@
+### R1.158 (5% was 28-01-2021)
+* Personal offers storage records
+* Free answer title
+* Story deep link
+* Scoped storage
+
+### R1.157 (5% was 21-01-2021)
+* Next button
+* Remote config search params
+* Finish purchase reminder ab
+
 ### R1.156 (5% was 15-01-2021)
 * Review notification fix
 * Remove old catalog code
