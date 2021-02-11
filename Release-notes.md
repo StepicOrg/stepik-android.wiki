@@ -1,3 +1,9 @@
+### R1.160 (5% was 11-02-2021)
+* View all card
+* Add analytic events
+* Stories bug deeplink
+* Chrome tab
+
 ### R1.159 (5% was 04-02-2021)
 * Course price promo
 * Enable filter empty result
