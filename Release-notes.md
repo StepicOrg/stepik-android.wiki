@@ -1,3 +1,6 @@
+### R1.161 (5% was 18-02-2021)
+* Google services analytic
+
 ### R1.160 (5% was 11-02-2021)
 * View all card
 * Add analytic events
