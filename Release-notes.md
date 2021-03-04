@@ -1,3 +1,7 @@
+### R1.163 (5% was 04-03-2021)
+* Fix deeplinks in LessonActivity
+* Update submission card
+
 ### R1.162 (5% was 25-02-2021)
 * Similar authors topics in course list 
 * Student submissions for teacher 
