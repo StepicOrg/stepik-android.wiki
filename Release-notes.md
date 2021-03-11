@@ -1,3 +1,10 @@
+### R1.164 (5% was 11-03-2021)
+* Update android kit
+* Disabled steps UI
+* Scroll extension
+* Room db migration tests 
+* Code quiz persist language
+
 ### R1.163 (5% was 04-03-2021)
 * Fix deeplinks in LessonActivity
 * Update submission card
