@@ -1,3 +1,8 @@
+### R1.165 (5% was 18-03-2021)
+* Submission card review/card design
+* Fill blanks cut quiz
+* Story part free answer
+
 ### R1.164 (5% was 11-03-2021)
 * Update android kit
 * Disabled steps UI
