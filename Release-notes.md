@@ -1,6 +1,6 @@
 ### R1.166 (5% was 25-03-2021)
 * Course recommendations/data and queries
-* persist empty input free answer
+* Persist empty input free answer
 * Home screen feature flag
 * Is enabled teachers
 * Rating bar visibility
