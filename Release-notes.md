@@ -1,3 +1,11 @@
+### R1.166 (5% was 25-03-2021)
+* Course recommendations/data and queries
+* persist empty input free answer
+* Home screen feature flag
+* Is enabled teachers
+* Rating bar visibility
+* Scrolling bar in step
+
 ### R1.165 (5% was 18-03-2021)
 * Submission card review/card design
 * Fill blanks cut quiz
