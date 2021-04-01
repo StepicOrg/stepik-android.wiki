@@ -1,3 +1,10 @@
+### R1.167 (5% was 01-04-2021)
+* New home screen fast continue
+* New home screen my courses
+* Course recommendations/UI
+* Update material components library
+* Submission card review/domain layer
+
 ### R1.166 (5% was 25-03-2021)
 * Course recommendations/data and queries
 * Persist empty input free answer
