@@ -1,3 +1,7 @@
+### R1.168 (5% was 08-04-2021)
+* Home screen fix layout
+* Stories filter language
+
 ### R1.167 (5% was 01-04-2021)
 * New home screen fast continue
 * New home screen my courses
