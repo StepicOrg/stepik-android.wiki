@@ -1,3 +1,9 @@
+### R1.169 (5% was 15-04-2021)
+* Specializations catalog block
+* Review steps for teachers
+* Paged list android kit
+* Fix focus in text quizzes in step quiz review fragment
+
 ### R1.168 (5% was 08-04-2021)
 * Home screen fix layout
 * Stories filter language
