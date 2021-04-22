@@ -1,3 +1,7 @@
+### R1.170 (5% was 21-04-2021)
+* Exam module syllabus/domain layer
+* Exam modules syllabus/ui
+
 ### R1.169 (5% was 15-04-2021)
 * Specializations catalog block
 * Review steps for teachers
