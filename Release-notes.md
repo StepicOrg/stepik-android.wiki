@@ -1,4 +1,4 @@
-### R1.170 (5% was 21-04-2021)
+### R1.170 (5% was 22-04-2021)
 * Exam module syllabus/domain layer
 * Exam modules syllabus/ui
 
