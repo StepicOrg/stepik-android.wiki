@@ -1,3 +1,9 @@
+### R1.171 (5% was 29-04-2021)
+* Personalized onboarding
+* Language analytics
+* Kotlin playground webview fix
+* Buy course analytic
+
 ### R1.170 (5% was 22-04-2021)
 * Exam module syllabus/domain layer
 * Exam modules syllabus/ui
