@@ -1,3 +1,8 @@
+### R1.173 (5% was 20-05-2021)
+* Finish demo lesson dialog/domain
+* Finish demo lesson dialog/UI
+* Unavailable module dialogs
+
 ### R1.171 (5% was 29-04-2021)
 * Personalized onboarding
 * Language analytics
