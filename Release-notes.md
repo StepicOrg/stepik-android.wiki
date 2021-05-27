@@ -1,3 +1,11 @@
+### R1.174 (5% was 27-05-2021)
+* Fix popular filters
+* Finalize exam modules
+* Measure splash loading
+* Default promo code
+* Unavailable module dialogs
+* Android 4 discontinue message
+
 ### R1.173 (5% was 20-05-2021)
 * Finish demo lesson dialog/domain
 * Finish demo lesson dialog/UI
