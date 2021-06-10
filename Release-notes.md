@@ -1,3 +1,9 @@
+### R1.175 (5% was 10-06-2021)
+* Personalized onboarding ver2
+* Update course continue analytics
+* User course actions analytics
+* Course finished screen
+
 ### R1.174 (5% was 27-05-2021)
 * Fix popular filters
 * Finalize exam modules
