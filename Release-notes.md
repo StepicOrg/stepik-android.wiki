@@ -1,3 +1,6 @@
+### R1.176 (5% was 16-06-2021)
+* Wishlist/logic
+
 ### R1.175 (5% was 10-06-2021)
 * Personalized onboarding ver2
 * Update course continue analytics
