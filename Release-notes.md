@@ -1,7 +1,11 @@
-### R1.176 (5% was 16-06-2021)
+### R1.178 (5% was 23-06-2021)
+* Wishlist/UI
+* Home user courses
+
+### R1.177 (5% was 16-06-2021)
 * Wishlist/logic
 
-### R1.175 (5% was 10-06-2021)
+### R1.176 (5% was 10-06-2021)
 * Personalized onboarding ver2
 * Update course continue analytics
 * User course actions analytics
