@@ -1,3 +1,8 @@
+### R1.179 (5% was 01-07-2021)
+* Course benefits/logic
+* Fix Xiaomi dark mode
+* Video player step navigation
+
 ### R1.178 (5% was 23-06-2021)
 * Wishlist/UI
 * Home user courses
