@@ -1,3 +1,6 @@
+### R1.180 (5% was 08-07-2021)
+* Catalog filter
+
 ### R1.179 (5% was 01-07-2021)
 * Course benefits/logic
 * Fix Xiaomi dark mode
