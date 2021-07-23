@@ -1,3 +1,7 @@
+### R1.182(5% was 23-07-2021)
+* User courses cosmetics 
+* Video player crash
+
 ### R1.181(5% was 15-07-2021)
 * Course benefits/UI transaction
 * Course benefits/UI container summary
