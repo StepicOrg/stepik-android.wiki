@@ -1,3 +1,6 @@
+### R1.184 (5% was 05-08-2021)
+* Debug menu
+
 ### R1.183 (5% was 29-07-2021)
 * Fix stories crash
 * Onboarding parsing crash
