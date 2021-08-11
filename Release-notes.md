@@ -1,3 +1,6 @@
+### R1.185 (5% was 11-08-2021)
+* Setup view binding
+
 ### R1.184 (5% was 05-08-2021)
 * Debug menu
 
