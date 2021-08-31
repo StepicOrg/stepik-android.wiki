@@ -1,3 +1,6 @@
+### R1.186 (5% was 31-08-2021)
+* Update AndroidKit dependencies
+
 ### R1.185 (5% was 11-08-2021)
 * Setup view binding
 
