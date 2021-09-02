@@ -1,3 +1,6 @@
+### R1.188 (5% was 02-09-2021)
+* Debug menu endpoints
+
 ### R1.186 (5% was 31-08-2021)
 * Update AndroidKit dependencies
 
