@@ -1,3 +1,9 @@
+### R1.189 (5% was 09-09-2021)
+* User course reviews screen #874
+* Update targetsdk to 30 #873
+* Remove product flavors #872
+* Code quiz config change bug #871
+
 ### R1.188 (5% was 02-09-2021)
 * Debug menu endpoints
 
