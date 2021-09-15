@@ -1,3 +1,8 @@
+### R1.190 (5% was 15-09-2021)
+* Has certificates bug
+* Debug menu stage debuggable
+* Lesson complete promocode 
+
 ### R1.189 (5% was 09-09-2021)
 * User course reviews screen #874
 * Update targetsdk to 30 #873
