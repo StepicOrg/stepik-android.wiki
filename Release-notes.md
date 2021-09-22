@@ -1,3 +1,8 @@
+### R1.191 (5% was 22-09-2021)
+* Course search logic
+* Min SDK 21
+* Escape HTML
+
 ### R1.190 (5% was 15-09-2021)
 * Has certificates bug
 * Debug menu stage debuggable
