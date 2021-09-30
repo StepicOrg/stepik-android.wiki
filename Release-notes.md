@@ -1,3 +1,7 @@
+### R1.192 (5% was 30-09-2021)
+* Update Firebase dependencies
+* Firebase analytics
+
 ### R1.191 (5% was 22-09-2021)
 * Course search logic
 * Min SDK 21
