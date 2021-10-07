@@ -1,3 +1,9 @@
+### R1.193 (5% was 07-10-2021)
+* Download image error
+* Hyperlink bug
+* OkHttp update
+* Course search UI
+
 ### R1.192 (5% was 30-09-2021)
 * Update Firebase dependencies
 * Firebase analytics
