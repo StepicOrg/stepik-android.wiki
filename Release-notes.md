@@ -1,3 +1,7 @@
+### R1.194 (5% was 13-10-2021)
+* Update exoplayer
+* Update checkout library
+
 ### R1.193 (5% was 07-10-2021)
 * Download image error
 * Hyperlink bug
