@@ -1,3 +1,8 @@
+### R1.195 (5% was 21-10-2021)
+* New purchase flow UI
+* Remote config analytics #898
+* Clear remote config flags
+
 ### R1.194 (5% was 13-10-2021)
 * Update exoplayer
 * Update checkout library
