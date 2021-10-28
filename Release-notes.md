@@ -1,3 +1,6 @@
+### R1.196 (5% was 28-10-2021)
+* Debug menu flag control
+
 ### R1.195 (5% was 21-10-2021)
 * New purchase flow UI
 * Remote config analytics #898
