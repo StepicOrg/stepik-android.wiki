@@ -1,3 +1,7 @@
+### R1.199 (5% was 18-11-2021)
+* Login focus #904
+* New purchase flow price tier logic
+
 ### R1.196 (5% was 28-10-2021)
 * Debug menu flag control
 
