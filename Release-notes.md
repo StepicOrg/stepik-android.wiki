@@ -1,3 +1,7 @@
+### R1.201 (5% was 02-12-2021)
+* Debug menu consume purchases
+* Migrate to Wishlist API
+
 ### R1.200 (5% was 25-11-2021)
 * Certificate name change
 * Update project
