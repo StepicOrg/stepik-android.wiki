@@ -1,3 +1,7 @@
+### R1.202 (5% was 09-12-2021)
+* Google billing library 
+* New buy action flow
+
 ### R1.201 (5% was 02-12-2021)
 * Debug menu consume purchases
 * Migrate to Wishlist API
@@ -7,7 +11,7 @@
 * Update project
 
 ### R1.199 (5% was 18-11-2021)
-* Login focus #904
+* Login focus
 * New purchase flow price tier logic
 
 ### R1.196 (5% was 28-10-2021)
@@ -15,7 +19,7 @@
 
 ### R1.195 (5% was 21-10-2021)
 * New purchase flow UI
-* Remote config analytics #898
+* Remote config analytics
 * Clear remote config flags
 
 ### R1.194 (5% was 13-10-2021)
@@ -43,10 +47,10 @@
 * Lesson complete promocode 
 
 ### R1.189 (5% was 09-09-2021)
-* User course reviews screen #874
-* Update targetsdk to 30 #873
-* Remove product flavors #872
-* Code quiz config change bug #871
+* User course reviews screen
+* Update targetsdk to 30
+* Remove product flavors
+* Code quiz config change bug
 
 ### R1.188 (5% was 02-09-2021)
 * Debug menu endpoints
