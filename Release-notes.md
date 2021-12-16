@@ -1,3 +1,8 @@
+### R1.203 (5% was 15-12-2021)
+* IAP revisions
+* Certificate name change bug
+* New purchase flow lesson demo
+
 ### R1.202 (5% was 09-12-2021)
 * Google billing library 
 * New buy action flow
