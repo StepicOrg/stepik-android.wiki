@@ -1,3 +1,10 @@
+### R1.204 (5% was 24-12-2021)
+* Settings contact support
+* Wishlist demo lesson
+* Promocode edit revision
+* Catalog redraw
+* New Year 2022 assets
+
 ### R1.203 (5% was 15-12-2021)
 * IAP revisions
 * Certificate name change bug
