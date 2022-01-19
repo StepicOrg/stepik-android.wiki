@@ -1,3 +1,7 @@
+### R1.206 (5% was 19-01-2022)
+* PNG To WebP 
+* Notification analytics 
+
 ### R1.204 (5% was 24-12-2021)
 * Settings contact support
 * Wishlist demo lesson
