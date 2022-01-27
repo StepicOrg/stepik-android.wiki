@@ -1,3 +1,9 @@
+### R1.207 (5% was 27-01-2022)
+* Support M1
+* Profile certificates redesign
+* Course announcements logic
+* Manual course benefit
+
 ### R1.206 (5% was 19-01-2022)
 * PNG To WebP 
 * Notification analytics 
