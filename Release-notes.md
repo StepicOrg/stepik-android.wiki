@@ -1,3 +1,8 @@
+### R1.209 (5% was 10-02-2022)
+* Announcements UI/Teachers
+* Announcements UI/Users
+* Update course info
+
 ### R1.208 (5% was 03-02-2022)
 * Update Android Kit dependencies
 * Remove storage permissions
