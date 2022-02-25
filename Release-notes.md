@@ -1,3 +1,8 @@
+### R1.211 (5% was 24-02-2022)
+*  Remove NY 
+*  Course card certificate widget 
+*  Update purchase button behavior
+
 ### R1.210 (5% was 17-02-2022)
 * Banner block
 
