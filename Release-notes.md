@@ -1,3 +1,6 @@
+### R1.212 (5% was 03-02-2022)
+* Exam redirect fix
+
 ### R1.211 (5% was 24-02-2022)
 *  Remove NY 
 *  Course card certificate widget 
