@@ -1,3 +1,6 @@
+### R1.216 (5% was 31-03-2022)
+* Remove FB auth
+
 ### R1.213 (5% was 09-03-2022)
 * Fix parcelable crash
 
