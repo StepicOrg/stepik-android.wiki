@@ -1,3 +1,7 @@
+### R1.217 (5% was 06-04-2022)
+* Accessibility analytics
+* Add Kaspresso
+
 ### R1.216 (5% was 31-03-2022)
 * Remove FB auth
 
